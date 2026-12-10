@@ -24,7 +24,7 @@ The focus of the project is **verification**: every instruction, hazard class, c
 
 Detailed datapath diagram (control, hazard status, MMU and cache included):
 
-![CPU architecture](docs/images/cpu_architecture.svg)
+![CPU architecture](cpu_architecture.svg)
 
 | Stage | Responsibility |
 |---|---|
